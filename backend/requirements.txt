@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+llama-index
+llama-index-llms-groq
+python-multipart
+# Database
+sqlalchemy
+pandas
